@@ -1,0 +1,8 @@
+streamlit>=1.36
+opencv-python>=4.9,<5
+numpy>=1.26
+matplotlib>=3.8
+pandas>=2.2
+scikit-learn>=1.4
+ultralytics>=8.2
+pytesseract>=0.3.10
